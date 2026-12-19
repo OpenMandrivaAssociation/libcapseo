@@ -13,7 +13,7 @@
 Summary:	A realtime encoder/decoder library
 Name:		libcapseo
 Version:	0.3.0
-Release:	0.%{gitdate}.7
+Release:	0.%{gitdate}.8
 License:	GPLv3+
 Group:		System/Libraries
 Url:		https://gitorious.org/projects/capseo/
